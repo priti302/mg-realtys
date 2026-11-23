@@ -5,10 +5,10 @@ import './Blog.css';
 
 function Blog() {
   useEffect(() => {
-    document.title = "Real Estate Blog - MG Realtys | Property Buying Guides & Market Updates";
+    document.title = "Pune Real Estate Blog 2026 - MG Realtys | Trends, Guides & Market Updates";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Expert real estate blog with property buying guides, investment tips, Pune market updates, and home-buying advice from MG Realtys.');
+      metaDesc.setAttribute('content', 'Explore Pune real estate trends, premium property insights, metro corridor growth, smart homes, RERA guidance, and home-buying advice for 2026.');
     }
   }, []);
 
@@ -24,39 +24,39 @@ function Blog() {
   };
 
   // Blog Categories
-  const categories = ['All', 'Property Investment', 'Home Buying Guide', 'Pune Real Estate News', 'Area Guides', 'Home Loan Tips', 'Luxury Properties', 'Commercial Real Estate', 'Sustainability', 'Smart Home Technology', 'Real Estate Law'];
+  const categories = ['All', 'Property Investment', 'Home Buying Guide', 'Pune Real Estate News', 'Area Guides', 'Home Loan Tips', 'Luxury Properties', 'Commercial Real Estate', 'Sustainability', 'Smart Home Technology', 'Real Estate Law', 'Market Trends'];
 
   // Featured Blog Posts
   const featuredBlogs = [
     {
-      id: 1,
-      title: 'Why Pune Remains One of India’s Best Property Markets',
-      excerpt: 'Explore the growth drivers, infrastructure upgrades, and buyer demand shaping Pune’s property market in 2026.',
+      id: 25,
+      title: 'Pune Real Estate Outlook 2027: The Growth Corridors to Watch',
+      excerpt: 'Explore the infrastructure-led markets, employment hubs, and micro-markets that may shape Pune property demand in 2027.',
       category: 'Pune Real Estate News',
       image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
-      content: 'Pune continues to attract homebuyers and investors because it balances strong employment growth with improving livability. The city’s IT hubs, educational institutes, and metro connectivity are creating long-term demand across multiple property segments.\n\nWhat is driving the market?\n• Expansion of IT and business parks in Hinjewadi, Kharadi, and Baner\n• Improved road and metro connectivity across the city\n• Rising end-user demand from young professionals and families\n• Steady rental activity and reliable appreciation in strategic areas\n\nFor buyers, Pune offers a mix of affordable entry points and premium lifestyle neighbourhoods. For investors, the city remains attractive due to consistent demand and strong infrastructure support.'
+      date: 'Nov 23, 2026',
+      content: 'Pune’s real estate market is entering a more location-focused phase. Buyers are looking beyond broad city averages and comparing micro-markets by infrastructure access, employment proximity, rental demand, and livability.\n\nGrowth corridors to watch:\n• Hinjewadi and Maan for IT-led residential demand\n• Kharadi and Wagholi for urban amenities and commercial activity\n• Baner-Balewadi for premium homes and social infrastructure\n• Ravet and Pimpri-Chinchwad for value-led end-user demand\n• Metro-connected areas for better daily commute and long-term value\n\nA strong outlook does not make every project a good investment. Compare RERA details, delivery history, approvals, future supply, and the final all-inclusive cost before deciding.'
     },
     {
-      id: 2,
-      title: 'Home Buying Checklist for First-Time Buyers in Pune',
-      excerpt: 'A practical step-by-step guide covering budget planning, legal checks, financing, and final property verification.',
+      id: 26,
+      title: 'The 2026 First-Time Buyer Checklist: From Budget to RERA',
+      excerpt: 'A practical checklist for Pune buyers covering affordability, loan planning, legal due diligence, possession, and final verification.',
       category: 'Home Buying Guide',
       image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 20, 2026',
-      content: 'Buying your first home is exciting, but it should be backed by careful planning and due diligence. Pune homebuyers need to look beyond the brochure and evaluate the actual long-term value of the property.\n\nBefore you sign:\n• Set a realistic budget and account for stamp duty and registration costs\n• Check the developer’s reputation and past project delivery record\n• Verify legal titles, approvals, and RERA registration\n• Review the layout, amenities, and future infrastructure in the area\n\nA smart purchase is not just about the price. It is about choosing a property that fits your lifestyle, budget, and growth potential in the neighbourhood.'
+      date: 'Nov 23, 2026',
+      content: 'Buying your first home is easier when the process is broken into clear checks. Start with affordability and continue through legal verification before paying a booking amount.\n\nUse this checklist:\n• Calculate EMI, down payment, stamp duty, registration, maintenance, and furnishing costs\n• Secure a loan pre-approval and compare total borrowing cost\n• Verify RERA registration, approved plans, title, encumbrances, and developer track record\n• Inspect sample homes, unit orientation, usable carpet area, parking, and society charges\n• Confirm possession terms, penalty clauses, amenity timelines, and refund provisions\n\nA good first home should fit your actual monthly cash flow and future life plans, not just the project advertisement.'
     },
     {
-      id: 3,
-      title: 'Best Pune Localities for Families and Investors in 2026',
-      excerpt: 'From Baner to Wakad, discover the neighbourhoods offering strong value, connectivity, and long-term appreciation.',
-      category: 'Area Guides',
+      id: 27,
+      title: 'Metro-Connected Living: How Pune Buyers Are Prioritising Commutes',
+      excerpt: 'Why walkability, last-mile access, and commute time are becoming more important than brochure amenities for modern buyers.',
+      category: 'Market Trends',
       image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 16, 2026',
-      content: 'Choosing the right locality can significantly affect both your lifestyle and your return on investment. In Pune, areas with schools, transport access, commercial activity, and future development are seeing the strongest momentum.\n\nPopular choices include:\n• Baner and Aundh for premium family living\n• Wakad and Ravet for value-driven buyers\n• Hinjewadi for professionals working in IT parks\n• Kharadi for connectivity and modern urban living\n\nBefore deciding, align your home choice with your commuting pattern, lifestyle needs, and investment horizon. A strategically chosen locality typically offers better resale value and rental demand.'
+      date: 'Nov 23, 2026',
+      content: 'Pune buyers are prioritising practical daily convenience. A metro-adjacent address can reduce commute uncertainty, but the complete journey matters: station distance, last-mile options, peak-hour road access, and security around the station.\n\nBefore choosing a home:\n• Measure travel time during your normal office hours\n• Check pedestrian access and safe last-mile transport\n• Compare projects at similar distances from the station\n• Review local commercial, school, and healthcare access\n• Evaluate future metro phases and nearby construction activity\n\nFor rental investors, commute convenience can improve tenant demand. For end-users, it can add lasting quality-of-life value.'
     }
   ];
 
@@ -68,7 +68,7 @@ function Blog() {
       category: 'Property Investment',
       image: 'https://images.unsplash.com/photo-1460317442991-0ec209397118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 28, 2026',
+      date: 'Nov 23, 2026',
       content: 'Pune offers a rare combination of affordability, growth, and long-term demand that makes it appealing for both investors and end-users. Strategic buyers are already positioning themselves in high-growth neighbourhoods before demand pushes prices higher.\n\nKey reasons to invest now:\n• Upcoming infrastructure and metro expansion\n• Rising demand from IT professionals and relocating families\n• Healthy rental yield in premium and emerging corridors\n• Strong appreciation in well-connected micro-markets\n• A healthy balance between residential demand and commercial growth\n\nIf your goal is wealth creation through property, Pune remains one of the smarter cities to act in today.'
     },
     {
@@ -78,7 +78,7 @@ function Blog() {
       category: 'Home Buying Guide',
       image: 'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 26, 2026',
+      date: 'Nov 23, 2026',
       content: 'The right real estate consultant can make the difference between a stressful search and a smooth purchase. In a competitive market like Pune, local expertise matters.\n\nWhat to look for in an agent:\n• Deep knowledge of the local market and current price trends\n• Transparency in communication and documentation\n• Strong relationships with trusted developers and legal experts\n• Ability to match you with properties aligned to your goals\n\nA good agent understands your needs, anticipates risk, and helps you make confident decisions without pressure.'
     },
     {
@@ -88,7 +88,7 @@ function Blog() {
       category: 'Home Buying Guide',
       image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 22, 2026',
+      date: 'Nov 23, 2026',
       content: 'Affordable housing in Pune is reshaping the market as more buyers focus on long-term value. Families want homes that offer strong connectivity, essential amenities, and a healthy investment outlook without overextending their budget.\n\nThis shift is driving demand in emerging areas with strong infrastructure. Buyers are placing greater emphasis on quality of life, community planning, and future appreciation rather than only the number of premium features in a project.\n\nThe winning formula is a well-located, well-priced home with reliable builders, good social infrastructure, and future growth potential.'
     },
     {
@@ -98,8 +98,31 @@ function Blog() {
       category: 'Luxury Properties',
       image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 18, 2026',
+      date: 'Nov 23, 2026',
       content: 'Luxury living in Pune is no longer defined only by price. Today’s buyers want homes that deliver a complete lifestyle experience — from wellness spaces and smart technology to privacy and quality construction.\n\nThe most sought-after luxury features include:\n• Spacious layouts and premium finishes\n• Smart home integration and security systems\n• Wellness amenities such as gyms, pools, and green spaces\n• Seamless access to schools, business districts, and social hubs\n\nFor discerning buyers, luxury homes are valued not just for status, but for lifestyle quality and sustained appreciation in the best parts of the city.'
+    }
+  ];
+
+  const trendingTopics = [
+    {
+      title: 'Pune Metro Growth Zones',
+      category: 'Market Trends',
+      description: 'Explore how metro access is influencing residential demand and neighbourhood value.'
+    },
+    {
+      title: 'Smart & Sustainable Homes',
+      category: 'Sustainability',
+      description: 'Discover energy-efficient features, green certifications, and connected home technology.'
+    },
+    {
+      title: 'Premium Rental Strategy',
+      category: 'Property Investment',
+      description: 'Find locations and property types that can support stronger tenant demand and rental yields.'
+    },
+    {
+      title: 'Low-EMI Home Planning',
+      category: 'Home Loan Tips',
+      description: 'Learn how deposit, tenure, loan type, and repayment planning affect monthly affordability.'
     }
   ];
 
@@ -114,7 +137,7 @@ function Blog() {
       image: 'https://images.unsplash.com/photo-1486325212027-8081e485255e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       excerpt: 'Explore Hinjewadi - its connectivity, amenities, property prices, and why it\'s ideal for IT professionals.',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Hinjewadi is one of Pune\'s most sought-after residential areas, known for its IT parks and modern infrastructure.\n\nConnectivity:\n• Direct connectivity to Pune International Airport\n• Well-connected via NH48 highway\n• Nearby railway stations for easy commute\n• Good public transportation options\n\nAmenities:\n• Multiple shopping malls and retail outlets\n• International schools and colleges\n• Hospitals and healthcare centers\n• Parks and recreational facilities\n• Restaurants and entertainment zones\n\nProperty Prices:\n• 1 BHK: ₹45-55 lakhs\n• 2 B HK: ₹65-80 lakhs\n• 3 B HK: ₹95-120 lakhs\n\nHinjewadi offers excellent value for living and investment with consistent appreciation.'
     },
     {
@@ -124,7 +147,7 @@ function Blog() {
       image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       excerpt: 'Complete information on home loan eligibility criteria, required documents, and tips to get faster approval.',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Understanding home loan eligibility and documentation requirements is crucial for a smooth approval process.\n\nEligibility Criteria:\n• Age: Typically 21-60 years\n• Income: Minimum monthly income of ₹25,000\n• Employment: Salaried or self-employed\n• Credit Score: Minimum 700 CIBIL score\n• Loan Amount: Up to 80-90% of property value\n\nRequired Documents:\n• PAN card and Aadhar card\n• Last 2 years tax returns\n• Last 6 months bank statements\n• Salary certificates and employment proof\n• Property documents and registration\n• Passport or driving license for ID verification\n\nTips for Faster Approval:\n• Maintain good credit score\n• Keep all documents ready\n• Apply to multiple banks for competitive rates\n• Consider pre-approval process\n• Provide complete and accurate information'
     },
     {
@@ -134,7 +157,7 @@ function Blog() {
       image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1475&q=80',
       excerpt: 'Premium property investment in Koregaon Park with details on amenities, pricing, and expected returns.',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Koregaon Park stands out as Pune\'s most prestigious residential locality, offering luxury living at its finest.\n\nLocation Highlights:\n• In the heart of Pune city\n• Close to business districts\n• Excellent school and hospital networks\n• High-end shopping and dining options\n• Surrounded by green spaces\n\nLuxury Amenities:\n• Spacious apartments with 4-5 BHK configurations\n• State-of-the-art fitness centers\n• Swimming pools and spa facilities\n• 24/7 security and surveillance\n• Concierge services\n• Parking facilities\n\nInvestment Potential:\n• Property prices range from ₹2-4 crore\n• Average annual appreciation: 10-12%\n• High rental yields: 3-4%\n• Premium end-users and investor interest\n• Strong resale value\n\nKoregaon Park is ideal for luxury living and premium investment opportunities.'
     },
     {
@@ -144,7 +167,7 @@ function Blog() {
       image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80',
       excerpt: 'Latest trends in commercial property, office space demand, and investment opportunities in Pune.',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Pune\'s commercial real estate sector is experiencing unprecedented growth with strong demand for office spaces.\n\nKey Trends:\n• Post-pandemic surge in office space demand\n• Growth of co-working spaces\n• Rise in commercial complexes in IT corridors\n• Increased demand for retail spaces\n• Development of business parks\n\nMarket Opportunities:\n• Office spaces in Hinjewadi and Baner\n• Retail shops in commercial hubs\n• Co-working space investment\n• Industrial warehouses in outskirts\n• Mixed-use developments\n\nExpected Returns:\n• Commercial properties: 8-10% annual appreciation\n• Retail spaces: 7-9% appreciation\n• Co-working: High rental yields 5-7%\n• Long-term leases provide stable income\n\nCommercial real estate offers attractive investment opportunities for savvy investors.'
     },
     {
@@ -154,7 +177,7 @@ function Blog() {
       image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       excerpt: 'Comprehensive guide to living in Baner and Aundh with details on schools, hospitals, and property prices.',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Baner and Aundh are rapidly developing residential areas in Pune, offering excellent living standards and investment potential.\n\nLocation Benefits:\n• Close to IT parks and business centers\n• Well-connected via highways and roads\n• Peaceful residential environment\n• Good weather and green surroundings\n• Growing infrastructure development\n\nEducational Institutions:\n• Multiple international and CBSE schools\n• Colleges and technical institutes\n• Educational hubs for children\n\nHealthcare Facilities:\n• Multi-specialty hospitals\n• Diagnostic centers\n• Clinics and medical facilities\n\nProperty Prices:\n• 1 BHK: ₹35-50 lakhs\n• 2 BHK: ₹55-75 lakhs\n• 3 BHK: ₹80-110 lakhs\n\nBaner and Aundh offer great value for families and first-time homebuyers.'
     },
     {
@@ -164,7 +187,7 @@ function Blog() {
       image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80',
       excerpt: 'Know the warning signs when buying investment properties and how to avoid costly mistakes.',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'When investing in real estate, it\'s crucial to identify potential red flags that could lead to costly mistakes.\n\nLegal Red Flags:\n• Incomplete or unclear property documents\n• Disputes in property ownership\n• Pending litigation on the property\n• Unregistered plots or properties\n• Properties without RERA approval\n\nMarket Red Flags:\n• Suspiciously low prices compared to market\n• High percentage of vacant properties\n• Declining neighborhood development\n• Excessive promoter involvement\n• Poor builder reputation\n\nPhysical Red Flags:\n• Construction defects or structural issues\n• Poor water and electricity supply\n• Lack of maintenance in common areas\n• Inadequate parking and open spaces\n• Environmental concerns nearby\n\nFinancial Red Flags:\n• Builders demanding full payment upfront\n• No clear payment schedule\n• Hidden charges and additional costs\n• Unclear loan terms and conditions\n\nAlways conduct thorough due diligence before making any investment decision.'
     },
     // NEW BLOG POSTS ADDED BELOW
@@ -175,7 +198,7 @@ function Blog() {
       category: 'Sustainability',
       image: 'https://images.unsplash.com/photo-1531913764164-f85c52a6e2f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Sustainability is no longer a luxury but a necessity in modern real estate. Pune is witnessing a significant shift towards eco-friendly and energy-efficient buildings.\n\nGreen Building Certifications in India:\n• IGBC (Indian Green Building Council) Certification\n• GRIHA (Green Rating for Integrated Habitat Assessment)\n• LEED (Leadership in Energy and Environmental Design) certification\n• BEE Star Rating for energy efficiency\n\nBenefits of Green Buildings:\n• 30-40% reduction in energy consumption\n• 20-30% lower water usage\n• Better indoor air quality\n• Higher property value and appreciation\n• Lower maintenance costs\n• Tax benefits and incentives\n\nTop Green Developments in Pune:\n• Sustainable townships in Hinjewadi\n• Eco-friendly projects in Baner\n• Rainwater harvesting systems in new developments\n• Solar-powered communities in Magarpatta\n• Waste management initiatives in premium projects\n\nFuture Trends:\n• Net-zero energy buildings\n• Smart water management systems\n• Use of recycled and sustainable materials\n• Green landscaping and urban forests\n• Carbon-neutral developments\n\nInvesting in green buildings not only benefits the environment but also ensures long-term value appreciation and lower operating costs.'
     },
     {
@@ -185,7 +208,7 @@ function Blog() {
       category: 'Smart Home Technology',
       image: 'https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Smart home technology is revolutionizing the way we live, offering convenience, security, and energy efficiency like never before.\n\nPopular Smart Home Features:\n• Voice-controlled assistants (Amazon Alexa, Google Home)\n• Automated lighting systems with motion sensors\n• Smart thermostats for temperature control\n• Advanced security systems with CCTV and smart locks\n• Automated blinds and window treatments\n• Smart appliances and IoT-enabled devices\n\nBenefits of Smart Homes:\n• Enhanced security and peace of mind\n• Energy savings through automation\n• Convenience and remote control access\n• Increased property value\n• Better quality of life\n• Accessibility features for elderly and disabled\n\nEmerging Technologies:\n• AI-powered home management systems\n• 5G connectivity integration\n• Smart energy management\n• Health monitoring sensors\n• Ambient intelligence\n\nProperty Value Impact:\n• Smart homes command 10-15% higher resale value\n• Premium for smart features: ₹5-10 lakhs\n• Faster sale and higher buyer interest\n• Better rental yields\n\nPune\'s Smart Home Projects:\n• Integrated smart cities developments\n• Automated gated communities\n• Tech-enabled apartments in Kharadi\n• Smart homes in Hinjewadi Phase 3\n\nWhen investing in a property, consider the smart home infrastructure as it significantly enhances both living experience and investment potential.'
     },
     {
@@ -195,7 +218,7 @@ function Blog() {
       category: 'Real Estate Law',
       image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 7, 2026',
+      date: 'Nov 23, 2026',
       content: 'The Real Estate (Regulation and Development) Act, 2016 (RERA) is a game-changer for the Indian real estate sector, protecting the interests of home buyers.\n\nWhat is RERA?\n• Regulatory authority for real estate sector\n• Mandatory registration of all projects\n• Protects buyers\' rights and interests\n• Ensures transparency in transactions\n• Dispute resolution mechanism\n\nKey Benefits for Home Buyers:\n• Timely possession guaranteed\n• Standardized sale agreements\n• 5% penalty for project delays\n• Detailed project information disclosure\n• Quality assurance and standards\n• Clear title verification\n\nBuyer Rights Under RERA:\n• Right to information about the project\n• Right to possession within stipulated time\n• Right to compensation for delays\n• Right to full refund with interest\n• Right to defect rectification\n• Right to withdraw with interest\n\nHow to File a Complaint:\n• Gather all documents and evidence\n• Submit complaint on state RERA website\n• Pay prescribed fees\n• Attend hearing (online/offline)\n• Get order within 60 days\n\nImportant RERA Provisions:\n• 70% of project funds in escrow account\n• Mandatory project timeline display\n• No changes in plan without buyer consent\n• Quarterly progress reports\n• Penalty for non-compliance: Up to 10% of property cost\n\nCase Studies:\n• Successful resolution of delayed projects\n• Compensation awarded to aggrieved buyers\n• Project cancellations and refunds\n• Builder accountability enforced\n\nRERA has made the Indian real estate market more transparent and buyer-friendly.'
     },
     {
@@ -205,7 +228,7 @@ function Blog() {
       category: 'Sustainability',
       image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Sustainable architecture is becoming mainstream in Indian real estate, with builders adopting green construction practices.\n\nSustainable Design Principles:\n• Passive solar design\n• Natural ventilation systems\n• Daylight harvesting techniques\n• Thermal mass and insulation\n• Water conservation strategies\n\nEco-Friendly Materials:\n• Bamboo and engineered wood\n• Recycled steel and aluminum\n• Low-VOC paints and finishes\n• Green concrete\n• Fly ash bricks and blocks\n• Sustainable insulation materials\n\nGreen Building Technologies:\n• Solar photovoltaic panels\n• Green roofs and living walls\n• Rainwater harvesting systems\n• Greywater recycling\n• Energy-efficient HVAC systems\n\nCost-Benefit Analysis:\n• Initial investment: 5-10% higher\n• Operational savings: 30-40% annually\n• Payback period: 3-7 years\n• Higher resale value: 10-20% premium\n\nCase Studies:\n• Successful green buildings in Pune\n• Cost savings achieved\n• Occupant satisfaction surveys\n• Environmental impact reduction\n\nAs sustainability becomes a priority, homes with green certifications and features will command premium prices in the market.'
     },
     {
@@ -215,7 +238,7 @@ function Blog() {
       category: 'Property Investment',
       image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Strategic real estate investment requires careful analysis of market conditions and smart decision-making.\n\nInvestment Approaches for 2026:\n1. Long-term buy and hold strategy\n   • Steady appreciation over time\n   • Rental income generation\n   • Tax benefits on rental income\n\n2. Short-term flips\n   • Renovate and resell for profit\n   • Quick returns but higher risk\n   • Focus on undervalued properties\n\n3. Commercial vs. Residential\n   • Commercial: Higher yields, long leases\n   • Residential: Steady demand, lower returns\n   • Mixed-use: Balanced portfolio\n\n4. Under-construction projects\n   • Lower initial investment\n   • Higher appreciation potential\n   • 3-5 year investment horizon\n\n5. Ready-to-move properties\n   • Immediate rental income\n   • Lower risk compared to under-construction\n   • Premium pricing but safe\n\nEmerging Investment Hotspots:\n• Kharadi - IT hub with steady demand\n• Wakad - Growing residential area\n• Pimpri-Chinchwad - Affordable options\n• Bavdhan - Upcoming connectivity corridor\n• Chakan - Industrial development zone\n\nRisk Management:\n• Diversify across locations and types\n• Invest in RERA-registered projects\n• Professional property inspection\n• Legal verification of documents\n• Insurance coverage\n\nExpected Returns 2026:\n• Residential: 8-12% annual appreciation\n• Commercial: 10-14% appreciation\n• Rental yields: 3-4% residential, 6-8% commercial\n• Overall returns: 12-18% inclusive of rental income\n\nSmart investment decisions backed by thorough research can create significant wealth through real estate.'
     },
     {
@@ -225,7 +248,7 @@ function Blog() {
       category: 'Home Buying Guide',
       image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80',
       author: 'MG Realtys Team',
-      date: 'Aug 24, 2026',
+      date: 'Nov 23, 2026',
       content: 'Home insurance is a critical protection for your most valuable asset. Understanding coverage options ensures comprehensive protection.\n\nTypes of Home Insurance Policies:\n1. Basic Structure Policy\n   • Covers building structure only\n   • Protection against fire, earthquakes\n   • Natural disasters coverage\n   • Limited coverage\n\n2. Standard Home Insurance\n   • Building + contents coverage\n   • Theft and burglary protection\n   • Personal liability coverage\n   • Alternative accommodation benefit\n   • Common in Pune\n\n3. Comprehensive Policy\n   • Full building and contents coverage\n   • Natural and man-made disasters\n   • Temporary alternative accommodation\n   • Jewellery and valuables coverage\n   • Personal liability\n\n4. Specific Perils Policy\n   • Selected risk coverage\n   • Customizable protection\n   • Cost-effective option\n\nWhat Home Insurance Covers:\n• Building structure\n• Fixed installations\n• Furniture and fixtures\n• Electronics and appliances\n• Personal belongings\n• Jewellery and valuables (limited)\n\nWhy Home Insurance is Essential:\n• Financial protection against unexpected events\n• Peace of mind\n• Required by most banks for home loans\n• Cost of rebuilding is significantly high\n• Protection against liability claims\n\nTips for Choosing Insurance:\n• Compare multiple insurers\n• Read the fine print and exclusions\n• Check claim settlement ratio\n• Understand the claim process\n• Review policy annually\n• Update coverage with property value changes\n\nCommon Exclusions:\n• Normal wear and tear\n• Tenant damages\n• War and nuclear risks\n• Intentional damage\n\nWith increasing property values, adequate home insurance is not just an option but a necessity for every homeowner.'
     },
     {
@@ -284,18 +307,18 @@ function Blog() {
   const faqs = [
     {
       id: 1,
-      question: 'How do I choose the right property?',
-      answer: 'Consider factors like location, connectivity, amenities, property type, budget, and future investment potential. Schedule a consultation with our experts for personalized guidance.'
+      question: 'Which Pune neighbourhoods are trending in 2026?',
+      answer: 'Demand is growing around strong employment and infrastructure corridors, including Hinjewadi, Kharadi, Baner-Balewadi, Ravet, and metro-connected areas. The best location depends on your commute, budget, and investment horizon.'
     },
     {
       id: 2,
-      question: 'Which area is best for investment in Pune?',
-      answer: 'Popular investment areas include Hinjewadi, Baner, Koregaon Park, and Viman Nagar. The best choice depends on your budget, lifestyle, and investment goals. Contact us for tailored recommendations.'
+      question: 'How does metro connectivity affect property value?',
+      answer: 'Homes near stations can benefit from stronger tenant demand and better long-term liquidity. Always assess last-mile access, walking distance, traffic, and the complete travel time rather than relying only on a nearby metro label.'
     },
     {
       id: 3,
-      question: 'What documents are required to buy a home?',
-      answer: 'Required documents typically include PAN card, Aadhar, bank statements, proof of income, and property-related documents. Our team will guide you through the complete process.'
+      question: 'What should I verify before booking a new home?',
+      answer: 'Verify RERA registration, approved plans, title and encumbrance details, possession terms, payment schedule, total charges, parking, and the developer’s delivery track record.'
     },
     {
       id: 4,
@@ -334,8 +357,8 @@ function Blog() {
       <section className="blog-hero">
         <div className="hero-bg"></div>
         <div className="hero-content">
-          <h1 className="hero-title">Real Estate Insights & Property Buying Guides</h1>
-          <p className="hero-subtitle">Expert advice, market updates, investment opportunities, and home-buying tips from MG Realtys.</p>
+          <h1 className="hero-title">Pune Real Estate Insights for 2026</h1>
+          <p className="hero-subtitle">Fresh market trends, smarter investment ideas, and practical guidance for buying or renting in Pune.</p>
           
           {/* Breadcrumb */}
           <nav className="breadcrumb">
@@ -354,6 +377,28 @@ function Blog() {
               className="search-input"
             />
             <button className="search-btn">🔍</button>
+          </div>
+        </div>
+      </section>
+
+      {/* Trending Topics Section */}
+      <section className="trending-topics-section">
+        <div className="section-container">
+          <h2 className="section-title">Trending Topics</h2>
+          <div className="trending-topics-grid">
+            {trendingTopics.map((topic) => (
+              <button
+                type="button"
+                key={topic.title}
+                className="trending-topic-card"
+                onClick={() => setSelectedCategory(topic.category)}
+              >
+                <span className="trending-topic-category">{topic.category}</span>
+                <h3>{topic.title}</h3>
+                <p>{topic.description}</p>
+                <span className="trending-topic-link">Explore topic →</span>
+              </button>
+            ))}
           </div>
         </div>
       </section>
@@ -496,7 +541,7 @@ function Blog() {
           <div className="sidebar-widget">
             <h4>Tags</h4>
             <div className="tags-cloud">
-              {['Real Estate', 'Pune', 'Investment', 'Home Buying', 'Property Market', 'RERA', 'Home Loan', 'Area Guide', 'Sustainability', 'Smart Home', 'Metro'].map((tag, idx) => (
+              {['Pune 2026', 'Metro Growth', 'Property Investment', 'Home Buying', 'RERA', 'Home Loan', 'Smart Homes', 'Green Buildings', 'Premium Living', 'Rental Yield', 'Area Guide'].map((tag, idx) => (
                 <span key={idx} className="tag">{tag}</span>
               ))}
             </div>
@@ -508,8 +553,8 @@ function Blog() {
       <section className="newsletter-section">
         <div className="section-container">
           <div className="newsletter-content">
-            <h2>Get Weekly Property Insights</h2>
-            <p>Subscribe to receive the latest real estate news, investment tips, and property updates.</p>
+            <h2>Get the Pune Property Brief</h2>
+            <p>Subscribe for weekly market trends, new project updates, investment insights, and practical home-buying guidance.</p>
             <form className="newsletter-form">
               <input type="email" placeholder="Enter your email" required />
               <button type="submit">Subscribe</button>
